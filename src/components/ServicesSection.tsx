@@ -1,11 +1,14 @@
 import {
+  Bot,
   CandlestickChart,
   CreditCard,
   Database,
   Globe,
   GraduationCap,
   Layers,
-  QrCode,
+  LayoutTemplate,
+  ScanBarcode,
+  Server,
   Smartphone,
   Truck,
 } from 'lucide-react';
@@ -30,10 +33,28 @@ const SERVICES = [
       'Cloud systems built with strict row-level tenant isolation, role-based access control (RBAC), and customizable merchant workspaces.',
   },
   {
-    icon: QrCode,
-    title: 'QR Traceability & Hardware Integration',
+    icon: ScanBarcode,
+    title: 'POS, Inventory & Barcode Systems',
     description:
-      'Item- and lot-level barcode/QR tracking paired with thermal label printing and scan-based status workflows.',
+      'Retail checkout, real-time stock alerts, item-level tracking, and thermal label/receipt printing.',
+  },
+  {
+    icon: LayoutTemplate,
+    title: 'Website Redesign & Modernization',
+    description:
+      'Transforming outdated, slow websites into fast, mobile-first digital platforms.',
+  },
+  {
+    icon: Bot,
+    title: 'Custom APIs, Bots & Workflow Automation',
+    description:
+      'Connecting existing tools, Telegram bots, SMS/email alerts, and automated data pipelines.',
+  },
+  {
+    icon: Server,
+    title: 'Cloud Hosting, Security & DevOps',
+    description:
+      'In-country VPS, SSL, Cloudflare, automated backups, and 99.9% uptime management.',
   },
   {
     icon: CreditCard,

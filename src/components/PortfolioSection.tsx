@@ -6,6 +6,7 @@ interface ProjectItem {
   status: string;
   description: string;
   previewImages?: string[];
+  liveUrl?: string;
   isNda?: boolean;
 }
 
@@ -13,6 +14,7 @@ const LIVE_PROJECTS: ProjectItem[] = [
   {
     title: 'Cibet Delivery Platform',
     status: 'Live Production (Web, Play Store, App Store & Telegram)',
+    liveUrl: 'https://cibetdelivery.com',
     previewImages: [
       '/previews/cibet.jpg',
       '/previews/cibet-app-1.jpg',
@@ -44,6 +46,20 @@ const LIVE_PROJECTS: ProjectItem[] = [
       'High-reliability trading and portfolio dashboard engineered for real-time market monitoring, multi-asset balance tracking, order execution workflows, and secure account management.',
   },
   {
+    title: 'Aura Invitations — Event & Digital Invitation Platform',
+    status: 'Live Production',
+    previewImages: [
+      '/previews/aura-invitations.jpg',
+      '/previews/aura-tpl-1.jpg',
+      '/previews/aura-tpl-2.jpg',
+      '/previews/aura-tpl-3.jpg',
+      '/previews/aura-tpl-4.jpg',
+      '/previews/aura-tpl-5.jpg',
+    ],
+    description:
+      'Animated digital event invitation and RSVP management platform featuring custom client portals, interactive schedules, directions, music, and live guest attendance tracking.',
+  },
+  {
     title: 'Multi-Tenant QR Menu & Merchant Operations SaaS',
     status: 'Live Production',
     previewImages: ['/previews/qrmenu.png'],
@@ -67,6 +83,7 @@ const LIVE_PROJECTS: ProjectItem[] = [
   {
     title: 'Carmel Kitchen — Hospitality Web Platform',
     status: 'Live Production',
+    liveUrl: 'https://caramelkitchenet.com',
     previewImages: ['/previews/carmel.jpg'],
     description:
       'Custom-domain commercial website for Carmel Kitchen in Bishoftu featuring mobile-first performance, digital menu, gallery, and Cibet online ordering integration.',
@@ -74,6 +91,7 @@ const LIVE_PROJECTS: ProjectItem[] = [
   {
     title: 'Sodran Donut — Merchant Web Platform',
     status: 'Live Production',
+    liveUrl: 'https://sodrandonut.com',
     previewImages: ['/previews/sodran.jpg'],
     description:
       'Custom-domain brand and ordering website for Sodran Donut featuring interactive menu browsing and direct Cibet delivery integration.',
@@ -213,6 +231,18 @@ export default function PortfolioSection() {
                     {project.description}
                   </p>
                 </div>
+
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-5 inline-flex w-fit items-center gap-1.5 rounded-full border border-cyan-400/30 bg-cyan-500/15 px-3.5 py-1.5 text-xs font-medium text-cyan-300 transition-colors hover:bg-cyan-500/25"
+                  >
+                    <span>Visit live site</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                )}
               </div>
             </div>
           ))}
