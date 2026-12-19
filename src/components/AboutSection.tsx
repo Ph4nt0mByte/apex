@@ -1,23 +1,23 @@
 const PILLARS = [
   {
-    title: 'Offline-First Engineering',
+    title: 'Works Without Internet',
     description:
-      'Local IndexedDB queuing and idempotent sync tuned for intermittent 2G/3G networks and low-end mobile devices.',
+      'Field teams keep taking orders, scanning stock, and registering records on 2G or offline—syncing automatically when signal returns.',
   },
   {
-    title: 'Multi-Tenant Isolation',
+    title: 'Enterprise Data Privacy',
     description:
-      'PostgreSQL Row-Level Security (RLS), role-based access control, and isolated merchant workspaces.',
+      'Each client, cooperative, or merchant operates in a strictly isolated workspace with role-based access and zero cross-organization leaks.',
   },
   {
-    title: 'Local Payment & Hardware',
+    title: 'Ethiopian Payments & Hardware',
     description:
-      'Native integrations with Chapa, telebirr, CBE Birr, M-Pesa, and USB-C thermal QR label printers.',
+      'Live integrations with Chapa, telebirr, CBE Birr, M-Pesa, and USB-C thermal QR label printers.',
   },
   {
-    title: 'Multilingual Localization',
+    title: 'Web, iOS, Android & Telegram',
     description:
-      'Production-ready interfaces in English, Amharic (አማርኛ), Afaan Oromoo, and additional regional languages.',
+      'Multilingual interfaces in English, Amharic (አማርኛ), Afaan Oromoo, and regional languages—deployed across web, iPhone, Android, and Telegram Mini Apps.',
   },
 ];
 
@@ -34,10 +34,10 @@ export default function AboutSection() {
               Built for real-world operations across Ethiopia
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-slate-300 sm:mt-4 sm:text-base">
-              Apex is an Ethiopian software engineering and digital platforms company
-              designing, building, and operating resilient web, mobile, and enterprise systems. We
-              specialize in offline-first applications, multi-tenant cloud platforms, custom ERP
-              systems, and QR-based traceability tools.
+              Apex is an Ethiopian software engineering company operating live production platforms
+              across Bishoftu, Addis Ababa, Adama, and Dukem. We design, build, and run resilient
+              web platforms, iOS &amp; Android apps, Telegram Mini Apps, custom ERPs, and QR
+              traceability systems engineered for real-world operations.
             </p>
           </div>
 
