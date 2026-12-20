@@ -19,7 +19,7 @@ export default function HomePage() {
         <ContactSection />
       </main>
       <footer className="border-t border-white/10 bg-[#0B0F17] py-8 text-center text-xs text-slate-500">
-        © {new Date().getFullYear()} Apex. Bishoftu &amp; Addis Ababa, Ethiopia.
+        © {new Date().getFullYear()} Apex. Ethiopia (Head Office: Bishoftu).
       </footer>
     </div>
   );

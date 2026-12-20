@@ -120,7 +120,7 @@ export default function Hero() {
         <div className="max-w-3xl">
           <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-300 backdrop-blur-md sm:mb-4">
             <MapPin className="h-3.5 w-3.5 text-cyan-400" aria-hidden="true" />
-            <span>Bishoftu &amp; Addis Ababa, Ethiopia</span>
+            <span>Ethiopia (Head Office: Bishoftu)</span>
           </div>
           <h1 className="text-[28px] leading-[1.15] font-semibold tracking-tight text-white sm:text-5xl lg:text-[54px] lg:leading-[1.08]">
             Digital Infrastructure, Multi-Tenant SaaS &amp; Enterprise Software Engineering

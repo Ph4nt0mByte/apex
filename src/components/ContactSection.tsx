@@ -30,7 +30,7 @@ export default function ContactSection() {
 
               <div className="flex items-center gap-3 text-sm text-slate-300">
                 <MapPin className="h-5 w-5 text-cyan-400" aria-hidden="true" />
-                <span>Bishoftu &amp; Addis Ababa, Ethiopia</span>
+                <span>Ethiopia (Head Office: Bishoftu)</span>
               </div>
 
               <div className="flex items-center gap-3 text-sm text-slate-300">
